@@ -1,0 +1,109 @@
+{
+  "games": {
+    "ZZZ": {
+      "keywords": [
+        "zenless zone zero",
+        "zzz"
+      ],
+      "sources": [
+        {
+          "name": "Game8",
+          "url": "https://game8.co/games/Zenless-Zone-Zero/archives/435683"
+        },
+        {
+          "name": "Crimson Witch",
+          "url": "https://crimsonwitch.com/codes/zzz"
+        },
+        {
+          "name": "Pocket Gamer",
+          "url": "https://www.pocketgamer.com/zenless-zone-zero/codes/"
+        }
+      ],
+      "redeem_mode": "manual_hoYoverse"
+    },
+    "HSR": {
+      "keywords": [
+        "honkai star rail",
+        "star rail",
+        "hsr"
+      ],
+      "sources": [
+        {
+          "name": "Game8",
+          "url": "https://game8.co/games/Honkai-Star-Rail/archives/"
+        },
+        {
+          "name": "Prydwen",
+          "url": "https://www.prydwen.gg/star-rail/"
+        },
+        {
+          "name": "Pocket Gamer",
+          "url": "https://www.pocketgamer.com/honkai-star-rail/codes/"
+        }
+      ],
+      "redeem_mode": "manual_hoYoverse"
+    },
+    "BD2": {
+      "keywords": [
+        "brown dust 2",
+        "browndust2",
+        "brown dust"
+      ],
+      "sources": [
+        {
+          "name": "Game8",
+          "url": "https://game8.co/games/Brown-Dust-2/archives/"
+        },
+        {
+          "name": "Pocket Gamer",
+          "url": "https://www.pocketgamer.com/brown-dust-2/codes/"
+        },
+        {
+          "name": "Crimson Witch",
+          "url": "https://crimsonwitch.com/codes/"
+        }
+      ],
+      "redeem_mode": "manual_bd2"
+    },
+    "WUWA": {
+      "keywords": [
+        "wuthering waves",
+        "wuw a",
+        "wuwa"
+      ],
+      "sources": [
+        {
+          "name": "Game8",
+          "url": "https://game8.co/games/Wuthering-Waves/archives/"
+        },
+        {
+          "name": "Pocket Gamer",
+          "url": "https://www.pocketgamer.com/wuthering-waves/codes/"
+        }
+      ],
+      "redeem_mode": "in_game"
+    },
+    "NIKKE": {
+      "keywords": [
+        "goddess of victory nikke",
+        "nikke"
+      ],
+      "sources": [
+        {
+          "name": "Game8",
+          "url": "https://game8.co/games/Goddess-of-Victory-NIKKE/archives/"
+        },
+        {
+          "name": "Pocket Gamer",
+          "url": "https://www.pocketgamer.com/goddess-of-victory-nikke/codes/"
+        }
+      ],
+      "redeem_mode": "in_game"
+    }
+  },
+  "bd2": {
+    "redeem_url": "https://redeem.bd2.pmang.cloud/bd2/index.html?lang=en-EN",
+    "nickname": "13ryce",
+    "auto_submit_enabled": false
+  }
+}
