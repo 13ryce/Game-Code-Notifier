@@ -8671,7 +8671,31 @@
       "url": "https://www.pocketgamer.com/honkai-star-rail/codes/",
       "first_seen": "2026-12-11T21:24:01.754977+00:00",
       "redemption": "manual_hoYoverse"
+    },
+    "WUWA:PERFECT": {
+      "game": "WUWA",
+      "code": "PERFECT",
+      "source": "Pocket Gamer",
+      "url": "https://www.pocketgamer.com/wuthering-waves/codes/",
+      "first_seen": "2026-12-15T23:48:20.887148+00:00",
+      "redemption": "in_game"
+    },
+    "WUWA:PREVIEW": {
+      "game": "WUWA",
+      "code": "PREVIEW",
+      "source": "Pocket Gamer",
+      "url": "https://www.pocketgamer.com/wuthering-waves/codes/",
+      "first_seen": "2026-12-15T23:48:20.887169+00:00",
+      "redemption": "in_game"
+    },
+    "WUWA:VERSION": {
+      "game": "WUWA",
+      "code": "VERSION",
+      "source": "Pocket Gamer",
+      "url": "https://www.pocketgamer.com/wuthering-waves/codes/",
+      "first_seen": "2026-12-15T23:48:20.887184+00:00",
+      "redemption": "in_game"
     }
   },
-  "last_run": "2026-12-13T03:04:17.343734+00:00"
+  "last_run": "2026-12-15T23:48:21.760246+00:00"
 }
