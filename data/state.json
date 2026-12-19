@@ -8695,7 +8695,63 @@
       "url": "https://www.pocketgamer.com/wuthering-waves/codes/",
       "first_seen": "2026-12-15T23:48:20.887184+00:00",
       "redemption": "in_game"
+    },
+    "HSR:AFTERFLARE": {
+      "game": "HSR",
+      "code": "AFTERFLARE",
+      "source": "Prydwen",
+      "url": "https://www.prydwen.gg/star-rail/",
+      "first_seen": "2026-12-19T00:52:13.223361+00:00",
+      "redemption": "manual_hoYoverse"
+    },
+    "HSR:FINALITY": {
+      "game": "HSR",
+      "code": "FINALITY",
+      "source": "Prydwen",
+      "url": "https://www.prydwen.gg/star-rail/",
+      "first_seen": "2026-12-19T00:52:13.223392+00:00",
+      "redemption": "manual_hoYoverse"
+    },
+    "HSR:FIREFLY": {
+      "game": "HSR",
+      "code": "FIREFLY",
+      "source": "Prydwen",
+      "url": "https://www.prydwen.gg/star-rail/",
+      "first_seen": "2026-12-19T00:52:13.223396+00:00",
+      "redemption": "manual_hoYoverse"
+    },
+    "HSR:HEARTHLORN": {
+      "game": "HSR",
+      "code": "HEARTHLORN",
+      "source": "Prydwen",
+      "url": "https://www.prydwen.gg/star-rail/",
+      "first_seen": "2026-12-19T00:52:13.223399+00:00",
+      "redemption": "manual_hoYoverse"
+    },
+    "HSR:OBSIDIAN": {
+      "game": "HSR",
+      "code": "OBSIDIAN",
+      "source": "Prydwen",
+      "url": "https://www.prydwen.gg/star-rail/",
+      "first_seen": "2026-12-19T00:52:13.223402+00:00",
+      "redemption": "manual_hoYoverse"
+    },
+    "HSR:TERMINUS": {
+      "game": "HSR",
+      "code": "TERMINUS",
+      "source": "Prydwen",
+      "url": "https://www.prydwen.gg/star-rail/",
+      "first_seen": "2026-12-19T00:52:13.223408+00:00",
+      "redemption": "manual_hoYoverse"
+    },
+    "HSR:TRAILBLAZER": {
+      "game": "HSR",
+      "code": "TRAILBLAZER",
+      "source": "Prydwen",
+      "url": "https://www.prydwen.gg/star-rail/",
+      "first_seen": "2026-12-19T00:52:13.223410+00:00",
+      "redemption": "manual_hoYoverse"
     }
   },
-  "last_run": "2026-12-18T14:11:35.777912+00:00"
+  "last_run": "2026-12-19T00:52:15.353132+00:00"
 }
