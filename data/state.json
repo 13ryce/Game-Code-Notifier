@@ -8751,7 +8751,15 @@
       "url": "https://www.prydwen.gg/star-rail/",
       "first_seen": "2026-12-19T00:52:13.223410+00:00",
       "redemption": "manual_hoYoverse"
+    },
+    "BD2:CASTLE": {
+      "game": "BD2",
+      "code": "CASTLE",
+      "source": "Pocket Gamer",
+      "url": "https://www.pocketgamer.com/brown-dust-2/codes/",
+      "first_seen": "2026-12-20T17:55:46.064508+00:00",
+      "redemption": "manual_bd2"
     }
   },
-  "last_run": "2026-12-20T13:36:26.868799+00:00"
+  "last_run": "2026-12-20T17:55:46.810602+00:00"
 }
