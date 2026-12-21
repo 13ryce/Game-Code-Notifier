@@ -8775,7 +8775,23 @@
       "url": "https://www.pocketgamer.com/brown-dust-2/codes/",
       "first_seen": "2026-12-20T23:59:50.207362+00:00",
       "redemption": "manual_bd2"
+    },
+    "HSR:BRIGHT": {
+      "game": "HSR",
+      "code": "BRIGHT",
+      "source": "Prydwen",
+      "url": "https://www.prydwen.gg/star-rail/",
+      "first_seen": "2026-12-21T21:01:34.712486+00:00",
+      "redemption": "manual_hoYoverse"
+    },
+    "HSR:SHIFTS": {
+      "game": "HSR",
+      "code": "SHIFTS",
+      "source": "Prydwen",
+      "url": "https://www.prydwen.gg/star-rail/",
+      "first_seen": "2026-12-21T21:01:34.712509+00:00",
+      "redemption": "manual_hoYoverse"
     }
   },
-  "last_run": "2026-12-21T12:06:10.392650+00:00"
+  "last_run": "2026-12-21T21:01:38.832514+00:00"
 }
