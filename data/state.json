@@ -8791,7 +8791,23 @@
       "url": "https://www.prydwen.gg/star-rail/",
       "first_seen": "2026-12-21T21:01:34.712509+00:00",
       "redemption": "manual_hoYoverse"
+    },
+    "WUWA:ELEMENTS": {
+      "game": "WUWA",
+      "code": "ELEMENTS",
+      "source": "Pocket Gamer",
+      "url": "https://www.pocketgamer.com/wuthering-waves/codes/",
+      "first_seen": "2026-12-29T23:28:38.169829+00:00",
+      "redemption": "in_game"
+    },
+    "WUWA:LEGEND": {
+      "game": "WUWA",
+      "code": "LEGEND",
+      "source": "Pocket Gamer",
+      "url": "https://www.pocketgamer.com/wuthering-waves/codes/",
+      "first_seen": "2026-12-29T23:28:38.169864+00:00",
+      "redemption": "in_game"
     }
   },
-  "last_run": "2026-12-29T02:07:54.303216+00:00"
+  "last_run": "2026-12-29T23:28:38.782568+00:00"
 }
